@@ -1,12 +1,12 @@
 ## problem 1
 
-- [ ] best matches
-  - [ ] filter the starter's k-NN matches with Lowe's ratio test
-  - [ ] save a best-match visualization for each pipeline
-- [ ] repeatability
-  - [ ] project matched points from image 1 to image 2
-  - [ ] choose a pixel threshold and count correct matches
-  - [ ] divide correct matches by the average keypoint count and compare pipelines
+- [+] best matches
+  - [+] filter the starter's k-NN matches with Lowe's ratio test
+  - [+] save a best-match visualization for each pipeline
+- [+] repeatability
+  - [+] project matched points from image 1 to image 2
+  - [+] choose a pixel threshold and count correct matches
+  - [+] divide correct matches by the average keypoint count and compare pipelines
 - [ ] homography estimation
   - [ ] implement DLT with SVD
   - [ ] implement RANSAC and refit the homography using its inliers
