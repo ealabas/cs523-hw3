@@ -7,13 +7,13 @@
   - [+] project matched points from image 1 to image 2
   - [+] choose a pixel threshold and count correct matches
   - [+] divide correct matches by the average keypoint count and compare pipelines
-- [ ] homography estimation
-  - [ ] implement DLT with SVD
-  - [ ] implement RANSAC and refit the homography using its inliers
-  - [ ] compare the estimate with
-- [ ] warping
-  - [ ] warp image 1 onto the image 2 grid
-  - [ ] save the warped image and residual
+- [+] homography estimation
+  - [+] implement DLT with SVD
+  - [+] implement RANSAC and refit the homography using its inliers
+  - [+] compare the estimate with
+- [+] warping
+  - [+] warp image 1 onto the image 2 grid
+  - [+] save the warped image and residual
 
 ## problem 2
 
