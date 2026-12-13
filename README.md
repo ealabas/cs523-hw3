@@ -27,10 +27,10 @@
 - [+] Horn-Schunck
   - [+] implement the iterative update from the lecture
   - [+] compare lambda values 10, 100 and 1000
-- [ ] evaluation
-  - [ ] plot ground-truth and estimated flows with quiver plots
-  - [ ] reconstruct frame 10 from frame 11 and display the residuals
-  - [ ] report mean endpoint error for all six settings and the zero-motion baseline
+- [+] evaluation
+  - [+] plot ground-truth and estimated flows with quiver plots
+  - [+] reconstruct frame 10 from frame 11 and display the residuals
+  - [+] report mean endpoint error for all six settings and the zero-motion baseline
 
 ## report
 
