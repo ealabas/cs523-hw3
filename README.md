@@ -21,9 +21,9 @@
   - [+] load both frames and read the ground truth
   - [+] convert the frames to grayscale in [0, 1] and Gaussian-smooth
   - [+] compute and display Ix, Iy and It
-- [ ] Lucas-Kanade
-  - [ ] solve the local systems and apply the minimum-eigenvalue threshold
-  - [ ] compare window sizes 5, 9 and 15
+- [+] Lucas-Kanade
+  - [+] solve the local systems and apply the minimum-eigenvalue threshold
+  - [+] compare window sizes 5, 9 and 15
 - [ ] Horn-Schunck
   - [ ] implement the iterative update from the lecture
   - [ ] compare lambda values 10, 100 and 1000
