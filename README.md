@@ -17,10 +17,10 @@
 
 ## problem 2
 
-- [ ] input and derivatives
-  - [ ] load both frames and read the ground truth
-  - [ ] convert the frames to grayscale in [0, 1] and Gaussian-smooth
-  - [ ] compute and display Ix, Iy and It
+- [+] input and derivatives
+  - [+] load both frames and read the ground truth
+  - [+] convert the frames to grayscale in [0, 1] and Gaussian-smooth
+  - [+] compute and display Ix, Iy and It
 - [ ] Lucas-Kanade
   - [ ] solve the local systems and apply the minimum-eigenvalue threshold
   - [ ] compare window sizes 5, 9 and 15
