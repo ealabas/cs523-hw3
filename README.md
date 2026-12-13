@@ -24,9 +24,9 @@
 - [+] Lucas-Kanade
   - [+] solve the local systems and apply the minimum-eigenvalue threshold
   - [+] compare window sizes 5, 9 and 15
-- [ ] Horn-Schunck
-  - [ ] implement the iterative update from the lecture
-  - [ ] compare lambda values 10, 100 and 1000
+- [+] Horn-Schunck
+  - [+] implement the iterative update from the lecture
+  - [+] compare lambda values 10, 100 and 1000
 - [ ] evaluation
   - [ ] plot ground-truth and estimated flows with quiver plots
   - [ ] reconstruct frame 10 from frame 11 and display the residuals
